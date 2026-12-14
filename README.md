@@ -15,3 +15,7 @@ knowledge of C++ would come in handy to debug the entirety of the AI sandbox
 and expand on the features present within the book, but it is not required.
 
 Code files present for all 9 chapters
+
+Needs DirectX 9 (June 2010)
+can be found here: https://www.microsoft.com/en-us/download/details.aspx?id=6812
+make sure to get SDK!
